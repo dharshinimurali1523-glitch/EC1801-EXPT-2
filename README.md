@@ -65,10 +65,11 @@ module tb2;
         a = 1; b = 1; #10;
 
         #10 $finish;
-#10;
+        10;
     end
 
 endmodule
+# Truth Table
 <img width="940" height="318" alt="image" src="https://github.com/user-attachments/assets/e0260c46-0ba4-44a6-94a7-88a2da16562b" />
 
 # Simulation Procedure
@@ -121,4 +122,17 @@ Output
 # OUTPUT
 <img width="1600" height="900" alt="WhatsApp Image 2026-11-26 at 8 57 02 PM" src="https://github.com/user-attachments/assets/164e2ff0-5303-4299-b0bc-b872a86da3a2" />
 
+# Viva-Voce Questions
+1. What is a logic gate?
+2. What are the basic logic gates in digital electronics?
+3. What is the Boolean expression for an AND gate? An OR gate? A NOT gate?
+4. Why is the NOT gate also called an inverter?
+5. What is a universal gate, and how can NAND/NOR realize AND, OR, and NOT?
+6. What is the purpose of a Verilog testbench?
+7. Why is a VCD file generated?
+8. What is the purpose of ./simv?
+9. What is the purpose of DVE?
+10. What is the difference between simulation and synthesis?
+11. What is the difference between $dumpfile and $dumpvars?
 
+    
