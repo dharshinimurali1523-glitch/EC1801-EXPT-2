@@ -17,9 +17,8 @@ The basic logic gates realize the following Boolean functions:
 # Theory / Synopsis
 Logic gates are the basic building blocks of digital systems. NAND and NOR are universal gates. XOR produces 1 when its inputs differ, while XNOR produces 1 when its inputs are equal.
 # Files to be Created
-File name	Purpose
-logic_gates.v	Logic-gate RTL
-logic_gates_tb.v	All input combinations and VCD generation
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8096dd9a-0550-4894-a8f0-f4930ac3d84a" />
+
  # Verilog  Program
  module basic_gates (
     input  wire a,
